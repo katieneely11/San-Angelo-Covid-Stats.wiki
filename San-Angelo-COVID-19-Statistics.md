@@ -1,4 +1,4 @@
-# San Angelo COVID-19 Statistics
+# Iteration 1
 Team Runtime Error\
 Team Members: Darian Espinoza and Kaitlyn Neely 
 
