@@ -6,4 +6,4 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 
 
 
-![](https://ibb.co/3B2MgZ9)
+![](https://i.ibb.co/t8gxVrT/CS4306-Use-Case-UMLDiagram.png)
