@@ -3,3 +3,7 @@ Team Runtime Error\
 Team Members: Darian Espinoza and Kaitlyn Neely 
 
 A software that gathers all of the San Angelo COVID-19 cases and sorts them according to age and gender.  A user can input their age and gender into the software and it will show the percentage of individuals in San Angelo that are also the same age and gender as the user.
+
+
+
+![](https://ibb.co/3B2MgZ9)
