@@ -20,6 +20,8 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 ![](https://i.ibb.co/WKbksM3/UISketch.png) 
 
 **Key use-cases:**
+* The raw data is retrieved from the City Of San Angelo website, then it is converted from the Excel spreadsheet format into the specific format used by the system through analysis of each element, then it is added into the database and the graphics are updated to reflect the newly included data.
+* The user enters their email and specifies whether they want alerts about new cases or to receive a one-time email containing the current graphical data. After this, either the graphical data is immediately sent and the email is discarded, or the email gets added into the email list of the database and is sent updates when the system receives and processes new data.
 
 **Architecture:** 
 * Major components of the website will be the total number of COVID cases in San Angelo that will be displayed as one of the first major elements, here there will be a graph that indicates how fast COVID numbers are going in San Angelo by the month. The website will get the information directly from San Angelo Live website and automatically update each day. This will be the only part of the website where users can not interact with any element.  
