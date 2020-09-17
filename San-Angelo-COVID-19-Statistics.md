@@ -14,5 +14,5 @@ Features list:
 UML Diagram:   
 ![](https://i.ibb.co/t8gxVrT/CS4306-Use-Case-UMLDiagram.png)
 
-UI Sketch:
+UI Sketch:\
 ![](https://i.ibb.co/WKbksM3/UISketch.png) 
