@@ -11,8 +11,10 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 * The system shall retrieve data from the official City Of San Angelo website and add it to the existing data.
 * The system shall output all current data in user-friendly graphical formats.
 
+
 **UML Diagram:**
 ![](https://i.ibb.co/t8gxVrT/CS4306-Use-Case-UMLDiagram.png)
+
 
 **UI Sketch:**\
 ![](https://i.ibb.co/WKbksM3/UISketch.png) 
