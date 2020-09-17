@@ -18,3 +18,11 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 
 **UI Sketch:**\
 ![](https://i.ibb.co/WKbksM3/UISketch.png) 
+
+**Key use-cases:**
+
+**Architecture:** 
+*Major components of the website will be the total number of COVID cases in San Angelo that will be displayed as one of the first major elements, here there will be a graph that indicates how fast COVID numbers are going in San Angelo by the month. The website will get the information directly from San Angelo Live website and automatically update each day. This will be the only part of the website where users can not interact with any element.  
+*Next there is the sign-up element that users can enter their email to receive updates of new COVID cases. This is a basic input that lets users simply write their email into the textbox and then press enter. This will save their email address so the program can automatically update them with new cases. 
+*There will also be a place for users to input their age, race, and gender so they can see how many individuals that have similar demographics have had COVID. This will be a simple checkbox method for each of the three categories. Once they have entered their information graphs detailing those who have the same demographics that have gotten COVID in San Angelo will be shown. These graphs will take the information from the San Angelo Live website and then cross reference the information the user put into the program. 
+
