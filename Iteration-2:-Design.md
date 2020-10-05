@@ -10,7 +10,10 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 * The system shall send out regular alerts based on a list of user-inputted emails when new data is received.
 * The system shall retrieve data from the official City Of San Angelo website and add it to the existing data.
 * The system shall output all current data in user-friendly graphical formats.
+
 *If time permits:*
+* A user shall be able to enter a specific start and end date and view data only from that time period.
+* A user shall be able to combine the previously mentioned time period feature and be able to specify to only show data from a specific age/gender group from that time period.
 
 **UML Use Case Diagram:**
 ![](https://i.ibb.co/t8gxVrT/CS4306-Use-Case-UMLDiagram.png)
