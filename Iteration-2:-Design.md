@@ -25,8 +25,8 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 * The user inputs their age and gender then the system pulls the references to each respective input and combines them to determine what age/gender group the user is part of. The system then uses that information to output the specific data associated with that age/gender group such as what percentage of the total data of the cases is from that age/gender group.
 
 
-**UML Class Diagram:**
-
+**UML Class Diagram:**  
+[![28bsLl.md.png](https://iili.io/28bsLl.md.png)](https://freeimage.host/i/28bsLl)
 
 **Architecture:** 
 * Major components of the website will be the total number of COVID cases in San Angelo that will be displayed as one of the first major elements, here there will be a graph that indicates how fast COVID numbers are going in San Angelo by the month. The website will get the information directly from San Angelo Live website and automatically update each day. This will be the only part of the website where users can not interact with any element.  
