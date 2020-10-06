@@ -16,7 +16,7 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 * A user shall be able to combine the previously mentioned time period feature and be able to specify to only show data from a specific age/gender group from that time period.
 
 **UML Use Case Diagram:**
-![](https://i.ibb.co/t8gxVrT/CS4306-Use-Case-UMLDiagram.png)
+![](https://ibb.co/WGP2xxb)
 
 
 **Key use-cases:**
