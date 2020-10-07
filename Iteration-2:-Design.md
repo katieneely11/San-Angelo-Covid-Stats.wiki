@@ -20,7 +20,7 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 
 
 ## **Key use-cases:**
-### *Data Retrieval Function*
+### *Data Retrieval System*
 
 **Function**
 
