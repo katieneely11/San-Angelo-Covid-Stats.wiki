@@ -28,7 +28,7 @@ Retrieves and converts data into usable format.
 
 **Description**
 
-The raw data is retrieved from the City Of San Angelo website, then it is converted from the Excel spreadsheet format into the specific format used by the system through analysis of each element.
+The raw data is retrieved from the [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19), then it is converted from the Excel spreadsheet format into the specific format used by the system through analysis of each element.
 
 **Inputs**
 
