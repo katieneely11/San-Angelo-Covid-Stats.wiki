@@ -23,52 +23,67 @@ A software that gathers all of the San Angelo COVID-19 cases and sorts them acco
 ### *Data Retrieval Function*
 
 **Function**
+
 Retrieves and converts data into usable format.
 
 **Description**
+
 The raw data is retrieved from the City Of San Angelo website, then it is converted from the Excel spreadsheet format into the specific format used by the system through analysis of each element.
 
 **Inputs**
+
 Excel spreadsheet
 
 **Source**
+
 City Of San Angelo Website
 
 **Outputs**
+
 Data reformatted into system-friendly manner.
 
 ### *Email Retrieval and Alert System*
 
 **Function**
+
 Email alert/graphic-delivery system
 
 **Description**
+
 The user enters their email and specifies whether they want alerts about new cases or to receive a one-time email containing the current graphical data. After this, either the graphical data is immediately sent and the email is discarded, or the email gets added into the email list of the database and is sent updates when the system receives and processes new data.
 
 **Inputs**
+
 User email. Specification of what action they want to perform (sign up for alerts or receive graphics).
 
 **Source**
+
 Email input section of website
 
 **Outputs**
+
 Either the insertion of user email to email array list or none.
 
 ### *User Data Retrieval and Display*
 
 **Function**
+
 Specific user data retrieval.
 
 **Description**
+
 The user inputs their age and gender then the system pulls the references to each respective input and combines them to determine what age/gender group the user is part of. The system then uses that information to output the specific data associated with that age/gender group such as what percentage of the total data of the cases is from that age/gender group.
 
 **Inputs**
+
 User age and gender.
 
 **Source**
+
 User age and gender input section of website.
 
 **Outputs**
+
 References to data in database that match user-inputted age/gender.
 
 
