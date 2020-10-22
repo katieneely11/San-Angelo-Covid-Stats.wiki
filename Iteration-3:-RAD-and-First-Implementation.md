@@ -61,14 +61,15 @@
 
     iv. System models
 
-            a. Scenarios
+    a. Scenarios
 
-            b. Use case model
-            ![](https://ibb.co/f07jPx8)
-            c. Object model
+    b. Use case model
+    ![](https://ibb.co/f07jPx8)
 
-            d. Dynamic model
+    c. Object model
 
-            e. User interface—navigational paths and screen mock-ups
+    d. Dynamic model
+
+    e. User interface—navigational paths and screen mock-ups
 
 4. Glossary
