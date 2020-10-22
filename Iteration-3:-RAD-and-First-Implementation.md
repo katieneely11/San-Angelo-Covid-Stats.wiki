@@ -64,7 +64,7 @@
     a. Scenarios
 
     b. Use case model
-    ![](https://ibb.co/f07jPx8)
+    ![](https://i.ibb.co/nkSx5L3/Untitled-Diagram.jpg)
 
     c. Object model
 
