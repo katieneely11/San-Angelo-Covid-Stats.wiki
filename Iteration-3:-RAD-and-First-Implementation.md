@@ -64,7 +64,7 @@
             a. Scenarios
 
             b. Use case model
-
+            ![Use Case Model](https://ibb.co/f07jPx8)
             c. Object model
 
             d. Dynamic model
