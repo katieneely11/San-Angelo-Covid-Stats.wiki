@@ -14,7 +14,7 @@ Success criteria #1: The system accurately displays the data according to the de
 
 Success criteria #2: The system correctly sends emails to the users, either through a one-time sending of the graphical data or sending alerts on a regular basis.
 
-Success criteria #3: The system successfully pulls the data from the City Of San Angelo website and correctly inserts it into the database.
+Success criteria #3: The system successfully pulls the data from the [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19) and correctly inserts it into the database.
 
 ### iv. Definitions, acronyms, and abbreviations
      
@@ -28,7 +28,7 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
      
 ## 2. Current system
 
-Currently, the people of San Angelo have no means to easily access and understand large amounts of COVID-19 related data specific to their area. The City of San Angelo website posts daily updates on the new positive cases in the area and provides graphs breaking down daily trends. However, daily trends don't allow residents to understand how the situation has progressed over recent time. They provide data for hospitalizations over time, but not every individual who tests positive for COVID-19 is hospitalized. As a result, there is no system in place that allows the people of San Angelo to see if overall trends and the number of cases are heading upwards or downwards. 
+Currently, the people of San Angelo have no means to easily access and understand large amounts of COVID-19 related data specific to their area. The [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19) posts daily updates on the new positive cases in the area and provides graphs breaking down daily trends. However, daily trends don't allow residents to understand how the situation has progressed over recent time. They provide data for hospitalizations over time, but not every individual who tests positive for COVID-19 is hospitalized. As a result, there is no system in place that allows the people of San Angelo to see if overall trends and the number of cases are heading upwards or downwards. 
 
 ## 3. Proposed system
 
