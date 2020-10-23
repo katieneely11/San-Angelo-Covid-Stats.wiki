@@ -27,10 +27,13 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
 ### vi. Overview
      
 ## 2. Current system
+
+Currently, the people of San Angelo have no means to easily access and understand large amounts of COVID-19 related data specific to their area. The City of San Angelo website posts daily updates on the new positive cases in the area and provides graphs breaking down daily trends. However, daily trends don't allow residents to understand how the situation has progressed over recent time. They provide data for hospitalizations over time, but not every individual who tests positive for COVID-19 is hospitalized. As a result, there is no system in place that allows the people of San Angelo to see if overall trends and the number of cases are heading upwards or downwards. 
+
 ## 3. Proposed system
 
 ### i. Overview
-        
+The aim of this system is to allow the people of San Angelo and its surrounding areas to access data that has been stored over time from the [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19) to allow them to easily interpret the large amounts of data that are made available over time. This will allow them to more easily see the trends and make more informed decisions.
         
 ### ii. Functional requirements
 
