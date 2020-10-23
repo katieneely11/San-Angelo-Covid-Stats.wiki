@@ -47,15 +47,15 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
 
    a. Usability
 
-      The system will not allow users to enter invalid values into the input areas and will trigger a warning if the input is invalid.
+   The system will not allow users to enter invalid values into the input areas and will trigger a warning if the input is invalid.
 
    b. Reliability
 
-     1. The system will consistently produce the same outputs for a given age/gender input. 
+   1. The system will consistently produce the same outputs for a given age/gender input. 
 
    c. Performance
 
-    1. The system will display the specific data related to the user input in a reasonable amount of time.
+   1. The system will display the specific data related to the user input in a reasonable amount of time.
 
    g. Packaging
 
