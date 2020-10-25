@@ -78,6 +78,8 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
    ![](https://i.ibb.co/9rkX6D8/Untitled-Diagram.jpg)
 
    c. Object model
+   
+   ![](https://i.ibb.co/vXpSbr1/Untitled-Diagram-4.jpg)
 
    d. Dynamic model
 
@@ -85,4 +87,3 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
 
    ![](https://i.ibb.co/LpDhv23/Untitled.png)
 
-4. Glossary
