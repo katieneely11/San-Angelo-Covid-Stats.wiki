@@ -76,6 +76,7 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
    d. Dynamic model
 
    e. User interface—navigational paths and screen mock-ups
-   
+
+   ![](https://i.ibb.co/LpDhv23/Untitled.png)
 
 4. Glossary
