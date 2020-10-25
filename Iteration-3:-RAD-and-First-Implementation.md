@@ -65,7 +65,9 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
 
    a. Scenarios
    
-
+   Registration of Personal Data Scenario
+   
+   ![](https://i.ibb.co/QJmrPnY/Untitled-Diagram-2.jpg)
 
    b. Use case model
 
