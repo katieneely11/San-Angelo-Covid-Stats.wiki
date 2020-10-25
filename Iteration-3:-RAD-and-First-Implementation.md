@@ -69,7 +69,7 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
 
    b. Use case model
 
-   ![](https://i.ibb.co/fQ78z9m/Untitled-Diagram-1.jpg)
+   ![](https://i.ibb.co/9rkX6D8/Untitled-Diagram.jpg)
 
    c. Object model
 
