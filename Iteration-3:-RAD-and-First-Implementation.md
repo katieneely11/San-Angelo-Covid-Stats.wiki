@@ -64,6 +64,8 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
 ### iv. System models
 
    a. Scenarios
+   
+
 
    b. Use case model
 
@@ -74,5 +76,6 @@ The aim of this system is to allow the people of San Angelo and its surrounding 
    d. Dynamic model
 
    e. User interface—navigational paths and screen mock-ups
+   ![](https://i.ibb.co/WKbksM3/UISketch.png) 
 
 4. Glossary
