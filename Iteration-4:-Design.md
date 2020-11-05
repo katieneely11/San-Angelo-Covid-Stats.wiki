@@ -1,3 +1,5 @@
+# Iteration 4: Design
+
 ## 1. Introduction
 
 ### i. Purpose of the system
@@ -26,3 +28,6 @@ Access matrix, which users access which parts of the software.
 ### vi. Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### vii. Boundary conditions
+## 4. Subsystem services
+
+UML Class Diagram for each subsystem in 3.ii
