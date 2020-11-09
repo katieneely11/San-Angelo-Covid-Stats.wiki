@@ -39,7 +39,7 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
 
 ### iv. Persistent data management
 
-![](https://i.ibb.co/XztcLFq/Untitled-Diagram-9.jpg)
+![](https://i.ibb.co/vHB38qx/Untitled-Diagram-11.jpg)
 
 ### v. Access control and security
 
