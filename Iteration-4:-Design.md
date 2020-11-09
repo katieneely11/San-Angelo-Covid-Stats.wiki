@@ -4,15 +4,27 @@
 
 ### i. Purpose of the system
 
+To provide the people of San Angelo with a simple method of accessing large amounts of COVID-19 data from the San Angelo area and the trends related to that data. It will also allow them to view specific data based on their demographic information.
+
 ### ii. Design goals
+
+1. To create a user interface that is easily accessible and navigable to ensure the smoothest experience for users.
+
+2. To format the subsystems and architecture of the system so that they interact as efficiently as possible with each other.
 
 ### iii. Definitions, acronyms, and abbreviations
 
+_COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
+
 ### iv. References
+
+[City of San Angelo Website - COVID-19 Statistics](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19)
 
 ### v. Overview
 
 ## 2. Current Software Architecture
+
+
 
 ## 3. Proposed Software Architecture
 
