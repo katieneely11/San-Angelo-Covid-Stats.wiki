@@ -12,3 +12,4 @@ We aim to create a software that gathers all of the San Angelo COVID-19 cases an
 * [Iteration 1: Requirements](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki/Iteration-1:-Requirements)
 * [Iteration 2: Design](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki/Iteration-2:-Design)
 * [Iteration 3: RAD and First Implementation](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki/Iteration-3:-RAD-and-First-Implementation)
+* [Iteration 4: Design](https://github.com/katieneely11/San-Angelo-Covid-Stats/wiki/Iteration-4:-Design)
