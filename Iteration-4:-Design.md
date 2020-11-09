@@ -30,7 +30,9 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
 
 ### i. Overview
 ### ii. Subsystem decomposition
-A UML Package Diagram to depict the packages or subsystems in your system.
+
+![](https://i.ibb.co/4NQ4Dwq/Untitled-Diagram-7.jpg)
+
 ### iii. Hardware/software mapping
 A UML Deployment Diagram to depict what software components are deployed on what kind of hardware components.
 ### iv. Persistent data management
