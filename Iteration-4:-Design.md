@@ -46,7 +46,9 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
 ![](https://i.ibb.co/SmSHyCM/Untitled-Diagram-10.jpg)
 
 ### vi. Global software control
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+
+The process begins with the user inputting some form of their personal data, either their age and gender or their email and what type of email they want to receive. This data is then sent to the server and the server processes what type of request it is. The server then takes action by either pulling the specified data from the database and sending it back to the user client to output to their screen, or by looking at the second email input and using it to determine whether the server sends a one-time email containing the graphical data or adding their email to the emailing list in the database.
+
 ### vii. Boundary conditions
 ## 4. Subsystem services
 
