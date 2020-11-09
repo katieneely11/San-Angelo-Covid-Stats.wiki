@@ -38,9 +38,13 @@ _COVID-19:_ Coronavirus, previously known as 2019 novel coronavirus.
 ![](https://i.ibb.co/fkCnnZ1/Untitled-Diagram-8.jpg)
 
 ### iv. Persistent data management
-A database model such as Entity-Relationship Diagram (video) or a NoSQL data model.
+
+![](https://i.ibb.co/XztcLFq/Untitled-Diagram-9.jpg)
+
 ### v. Access control and security
-Access matrix, which users access which parts of the software.
+
+![](https://i.ibb.co/SmSHyCM/Untitled-Diagram-10.jpg)
+
 ### vi. Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### vii. Boundary conditions
