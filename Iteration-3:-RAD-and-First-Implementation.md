@@ -10,11 +10,9 @@ Due to the geo-specific nature of the data, the scope of the system's applicable
 
 ### iii. Objectives and success criteria of the project
 
-Success criteria #1: The system accurately displays the data according to the demographic specified by the user.
+Success criteria #1: The system correctly sends emails to the users, either through a one-time sending of the graphical data or sending alerts on a regular basis.
 
-Success criteria #2: The system correctly sends emails to the users, either through a one-time sending of the graphical data or sending alerts on a regular basis.
-
-Success criteria #3: The system successfully pulls the data from the [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19) and correctly inserts it into the database.
+Success criteria #2: The system successfully pulls the data from the [City Of San Angelo website](https://www.cosatx.us/departments-services/health-services/coronavirus-covid-19) and correctly inserts it into the database.
 
 ### iv. Definitions, acronyms, and abbreviations
      
